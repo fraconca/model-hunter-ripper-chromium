@@ -1,4 +1,4 @@
-# Sketchfab Ripper CLI (v1)
+# Sketchfab Model Ripper CLI (v1)
 
 CLI em Go que automatiza o navegador (via `go-rod`) e injeta o userscript [sketchfab-ripper.user.js](sketchfab-ripper.user.js) para baixar modelos do Sketchfab em `.zip` (contendo `.glb` ou `.fbx` + texturas) direto pelo terminal.
 
@@ -6,9 +6,8 @@ CLI em Go que automatiza o navegador (via `go-rod`) e injeta o userscript [sketc
 
 ## 1. Instalação e Compilação
 
-### Opção A: Rodar direto da pasta `v1`
+### Opção A: Rodar direto da pasta do projeto
 ```bash
-cd "/Applications/SERVER/🧩 EXTENSIONS/MODEL HUNTER/model-hunter-ripper-2/_ref-2/v1"
 go build -o sketchfab-ripper .
 ./sketchfab-ripper -format glb -out ./downloads "https://sketchfab.com/3d-models/..."
 ```
